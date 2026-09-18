@@ -4,7 +4,7 @@
 
 # Egle: Music Library Manager, HiFi Player & Mass Tag Editor for Windows
 
-**All-in-one music suite for Windows: batch tag editor with audio fingerprint recognition, bit-perfect HiFi player, a 3D shelf with vinyl records, CDs and cassettes, FLAC authenticity checker, cover-art manager and an AutoEQ to Rockbox converter, all in a single 15 MB native app.**
+**All-in-one music suite for Windows: batch tag editor with audio fingerprint recognition, bit-perfect HiFi player, a 3D shelf with vinyl records, CDs and cassettes, FLAC authenticity checker, cover-art manager, a Rockbox theme and settings manager and an AutoEQ to Rockbox converter, all in a single 15 MB native app.**
 
 [![Download](https://img.shields.io/badge/⬇%20Download-Get%20the%20app-7C3AED?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/EgleAudioSuite/egle/releases/latest)
 [![Latest Release](https://img.shields.io/badge/Latest-v3.0.0-0EA5E9?style=for-the-badge)](https://github.com/EgleAudioSuite/egle/releases/latest)
@@ -19,13 +19,14 @@
 
 ## What is Egle?
 
-**Egle** is a fast, native Windows desktop app to organize, clean, tag and play your music library. It puts together six tools that usually need five different programs:
+**Egle** is a fast, native Windows desktop app to organize, clean, tag and play your music library. It puts together seven tools that usually need five different programs:
 
 - a **mass tag editor** that can auto-fix MP3 and FLAC tags, recognize a song from the audio itself and fill in the official details, remove the "explicit" tag for you, tidy up genres and artist separators, renumber tracks, calculate ReplayGain for even volume and clear junk metadata across thousands of files at once;
 - a **bit-perfect HiFi music player** with ReplayGain, gapless album playback and a transparent resampler that handles mixed sample rates without a gap between tracks;
 - a **music library manager** with albums, artists, genres, playlists, favorites, listening history, a duplicate finder, smart playlists from plain-language queries and a 3D cover-flow view where your albums can look like vinyl records, CDs or cassettes;
 - a **FLAC authenticity checker** (real-time spectrogram) to spot fake or transcoded FLACs;
 - a **cover-art / DAP manager** to embed, resize and clean artwork across formats, sync albums to a Rockbox player at any folder depth, and compare tags and quality between PC and device;
+- a **Rockbox theme and settings manager** for DAPs running Rockbox: install and export themes, design one from an album cover, apply it from the PC, back up and restore the player settings, move them to a second player, and check the device for missing files;
 - an **AutoEQ to Rockbox EQ converter** for your DAP.
 
 It can also fill in what your files never had: artist photos and biographies, album covers, lyrics and worldwide play counts, fetched from the web and all sitting behind a single switch you can turn off.
@@ -142,6 +143,20 @@ Type what you want in plain language, like `90s r&b`, `best of Radiohead` or `mo
 
 It also transfers playlists between your PC and your DAP. Egle matches the same songs on both sides even when the file paths are different, writes the playlist on the device, and can copy over the songs that are missing. A `PC | DAP` switch on the Playlists page lets you list, open, create, rename and delete the playlists already on your connected player. Saving and writing to a DAP are Supporter features.
 
+### 🎼 Rockbox Studio: themes and settings for your player
+
+If your DAP runs Rockbox, Egle is the desktop companion for it, and this part is free on every tier.
+
+Install a theme from a `.zip` (drop it on the window), uninstall it, export one you already have, and **apply it from the PC**: Egle writes the settings the player picks up on its next start, and leaves a shortcut on the device so the time after that it takes one tap. It checks the contrast first and tells you if a theme would leave the screen unreadable, which on most players is a mess to get out of.
+
+The **Studio** builds a theme for you: start from an album cover, from Egle's own color palette, from a theme already on the player, or from nothing. The preview is at the real screen size of your device, so the background is written at exactly the right resolution. A background that is even one pixel off is silently hidden by Rockbox, which is the kind of thing you only find out later. The player screens come from a template for now, so this is a color, font and background designer, not a full screen editor yet.
+
+**Settings** takes a snapshot of your player: either just the settings file, or the whole `.rockbox` folder. You can compare a snapshot with the player as it is now, put back only the entries you pick, and **move your settings to a second player**, where Egle works out which ones exist on the other device, which files it has to bring along and which ones cannot travel, and says so (Supporter). Shortcuts, EQ presets and the quick screen are editable from the PC too, which beats doing it with the player's own buttons.
+
+Last, a **check-up** of the device: themes missing a font or a background, backgrounds sized for another screen, leftover files no theme uses, and how much space you would get back.
+
+Every write to the player makes a restore point on your PC first, and nothing is written to the device without one.
+
 ### 📈 FLAC Authenticity Checker
 
 A real-time spectrogram (FFT) to spot fake or up-transcoded FLAC files at a glance.
@@ -158,7 +173,7 @@ There is also an advanced scan: for the files you have on both your PC and your 
 
 ### Plus
 
-Portable mode · 7 languages (EN / IT / FR / ES / DE / PT / JA) · custom color-palette editor · full backup and restore to a single `.zip` · glass UI · guided onboarding tour.
+Portable mode · 7 languages (EN / IT / FR / ES / DE / PT / JA) · custom color-palette editor · full backup and restore to a single `.zip` · restore points for anything written to a Rockbox player · glass UI · guided onboarding tour.
 
 ---
 
@@ -170,7 +185,8 @@ A lot of people land on Egle coming from another music app, so here is where it 
 - **From MusicBee or MediaMonkey:** Egle is far lighter (one 15 MB app, installing is optional) and nicer to look at, and it still covers the full job: library, tagging, bit-perfect playback and DAP sync, without the clutter. Artist photos, biographies and missing covers get filled in for you instead of needing a plugin.
 - **From foobar2000:** the bit-perfect playback you expect, but with a real bulk tag editor, a cover-art manager and a FLAC authenticity checker already built in, wrapped in a modern interface and with no extra components to track down.
 - **From MusicBrainz Picard:** the same fingerprint matching against AcoustID and the same official MusicBrainz data, except here it is one operation inside a wider cleanup pass, it fills only the fields you let it touch, and it shows you the result file by file before writing anything.
-- **Coming from a Rockbox or iPod setup:** Egle scans your library at any folder depth, mirrors it onto the player, syncs the cover art, builds smart playlists straight onto the device, and can compare tags and audio quality between PC and DAP to keep both sides in sync. The AutoEQ to Rockbox EQ converter lives in the same app.
+- **Coming from a Rockbox or iPod setup:** Egle scans your library at any folder depth, mirrors it onto the player, syncs the cover art, builds smart playlists straight onto the device, and can compare tags and audio quality between PC and DAP to keep both sides in sync. On a Rockbox player it also manages the themes, designs new ones from an album cover, applies them without digging through the device menus, and backs up the player settings so you can put them back or move them to another player. The AutoEQ to Rockbox EQ converter lives in the same app.
+- **From Rockbox Utility:** the official tool installs the firmware and downloads themes, and Egle does neither: firmware flashing is the one operation that can really break a player, so it is left to the tool that is made for it. What Egle adds is everything after that, on the PC: a theme designer, one-click apply, settings backup and transfer between players, and a device check-up. Use both.
 
 One app instead of five, easy on the eyes, and free to download and use. Windows only for now.
 
