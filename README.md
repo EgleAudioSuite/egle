@@ -155,6 +155,8 @@ The **Studio** builds a theme for you: start from an album cover, from Egle's ow
 
 Last, a **check-up** of the device: themes missing a font or a background, backgrounds sized for another screen, leftover files no theme uses, and how much space you would get back.
 
+Two tools here write to the player, and only one of them asks you to be a supporter. That is on purpose: Rockbox Studio looks after the player's own firmware, its themes and its settings, and it is free on every tier because it is the tool Egle introduces itself to the Rockbox community with. Smart Playlists copy your music onto the device, and that is the part reserved for supporters. Moving settings from one player to another is the single exception inside Rockbox Studio.
+
 Every write to the player makes a restore point on your PC first, and nothing is written to the device without one.
 
 ### 📈 FLAC Authenticity Checker
