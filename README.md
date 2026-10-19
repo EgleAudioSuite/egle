@@ -8,10 +8,10 @@
 
 [![Download](https://img.shields.io/badge/⬇%20Download-Get%20the%20app-7C3AED?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/EgleAudioSuite/egle/releases/latest)
 [![Latest Release](https://img.shields.io/badge/Latest-v3.0.0-0EA5E9?style=for-the-badge)](https://github.com/EgleAudioSuite/egle/releases/latest)
-[![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#system-requirements)
+[![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#%EF%B8%8F-system-requirements)
 [![Support on Patreon](https://img.shields.io/badge/Support-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/egleMusic)
 
-[**⬇️ Download**](#-download) · [**✨ Features**](#-features) · [**🎧 Supported formats**](#-supported-formats) · [**💜 Support on Patreon**](https://www.patreon.com/cw/egleMusic)
+[**⬇️ Download**](#%EF%B8%8F-download) · [**✨ Features**](#-features) · [**🎧 Supported formats**](#-supported-formats) · [**💜 Support on Patreon**](https://www.patreon.com/cw/egleMusic)
 
 </div>
 
@@ -256,7 +256,7 @@ The zip is not just a loose `.exe`. Inside you get both ways to run Egle, so pic
 - **Installer**: run the setup and Egle installs like a normal Windows app, with a Start menu shortcut and an uninstaller.
 - **Portable**: just unzip and launch the `.exe`. Nothing gets installed and nothing is written to the system. It keeps its settings in a file right next to the executable, so it works great from a USB stick.
 
-> Egle is closed-source freeware. This repository only holds the documentation and the release builds; the source code stays private. See [LICENSE](LICENSE).
+> Egle is closed-source freeware. This repository only holds the documentation and the release builds; the source code stays private. See [LICENSE](https://github.com/EgleAudioSuite/egle/blob/main/LICENSE).
 
 ---
 
