@@ -4,7 +4,7 @@
 
 # Egle: Music Library Manager, HiFi Player & Mass Tag Editor for Windows
 
-**All-in-one music suite for Windows: batch tag editor with audio fingerprint recognition, bit-perfect HiFi player, a 3D shelf with vinyl records, CDs and cassettes, FLAC authenticity checker, cover-art manager, a Rockbox theme and settings manager and an AutoEQ to Rockbox converter, all in a single 15 MB native app.**
+**All-in-one music suite for Windows: batch tag editor with audio fingerprint recognition, bit-perfect HiFi player, a 3D shelf with vinyl records, CDs and cassettes, FLAC authenticity checker, cover-art manager, a Rockbox theme designer and settings manager and an AutoEQ to Rockbox converter, all in a single 15 MB native app.**
 
 [![Download](https://img.shields.io/badge/⬇%20Download-Get%20the%20app-7C3AED?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/EgleAudioSuite/egle/releases/latest)
 [![Latest Release](https://img.shields.io/badge/Latest-v3.0.0-0EA5E9?style=for-the-badge)](https://github.com/EgleAudioSuite/egle/releases/latest)
@@ -26,7 +26,7 @@
 - a **music library manager** with albums, artists, genres, playlists, favorites, listening history, a duplicate finder, smart playlists from plain-language queries and a 3D cover-flow view where your albums can look like vinyl records, CDs or cassettes;
 - a **FLAC authenticity checker** (real-time spectrogram) to spot fake or transcoded FLACs;
 - a **cover-art / DAP manager** to embed, resize and clean artwork across formats, sync albums to a Rockbox player at any folder depth, and compare tags and quality between PC and device;
-- a **Rockbox theme editor and settings manager** for DAPs running Rockbox: see every theme the way the player draws it, edit one on a canvas, make one from an album cover in three clicks, apply it from the PC, rebuild the Database menu the way you browse, back up and restore the player settings, move them to a second player, and check the device for missing files;
+- a **Rockbox theme designer and settings manager** for any DAP running Rockbox, whatever its brand and screen: see every theme the way the player draws it, build any theme you like on a canvas, make one from an album cover in three clicks, apply it from the PC, rebuild the Database and main menus the way you browse, back up and restore the player settings, move them to a second player, and check the device for missing files;
 - an **AutoEQ to Rockbox EQ converter** for your DAP.
 
 It can also fill in what your files never had: artist photos and biographies, album covers, lyrics and worldwide play counts, fetched from the web and all sitting behind a single switch you can turn off.
@@ -41,29 +41,45 @@ It is built with Rust and Tauri, so it is a single light `.exe` (around 15 MB). 
 
 <div align="center">
 
-| Music Library | Now Playing |
+| Music Library | Genres, as a mosaic of your covers |
 |:---:|:---:|
-| ![Music library manager for Windows with album grid and player bar](assets/screenshot-library.jpg) | ![HiFi bit-perfect now playing view with synced lyrics](assets/screenshot-nowplaying.jpg) |
+| ![Music library manager for Windows with album grid and player bar](assets/screenshot-library.jpg) | ![Genres page showing each genre as a mosaic of its album covers](assets/screenshot-genres.jpg) |
 
-| Picture Flow: vinyl, CDs and cassettes in 3D | Manage views: a look per album, artist, genre or era |
+| Now Playing, with the album as a cassette | Picture Flow: vinyl, CDs and cassettes in 3D |
 |:---:|:---:|
-| ![3D cover flow showing albums as vinyl records, CDs and cassettes](assets/screenshot-pictureflow.jpg) | ![Rules window assigning a vinyl, CD or cassette look per album, artist, genre or year range](assets/screenshot-skins.jpg) |
+| ![Full screen now playing view with the album shown as a cassette next to its tags](assets/screenshot-nowplaying.jpg) | ![3D cover flow showing albums as vinyl records, CDs and cassettes](assets/screenshot-pictureflow.jpg) |
 
-| Graphic mods: replace the artwork with your own | Artists, with photos found online |
+| Manage views: a look per album, artist, genre or era | Graphic mods: replace the artwork with your own |
 |:---:|:---:|
-| ![Picture Flow mod panel replacing record, jewel case and cassette artwork with custom PNG files](assets/screenshot-mods.jpg) | ![Artists page showing artist photos fetched online instead of album covers](assets/screenshot-artists.jpg) |
+| ![Rules window assigning a vinyl, CD or cassette look per album, artist, genre or year range](assets/screenshot-skins.jpg) | ![Picture Flow mod panel replacing record, jewel case and cassette artwork with custom PNG files](assets/screenshot-mods.jpg) |
 
-| Artist page with biography and details | Massive Tag Editor: easy tool to organize your library |
+| Artists, with photos found online | Artist page with biography and details |
 |:---:|:---:|
-| ![Artist page with online biography, country, active years and genres](assets/screenshot-artist.jpg) | ![Mass tag editor to organize your music library](assets/screenshot-masstag.jpg) |
+| ![Artists page showing artist photos fetched online instead of album covers](assets/screenshot-artists.jpg) | ![Artist page with online biography, country, active years and genres](assets/screenshot-artist.jpg) |
 
-| Smart Playlists (plain-language, offline) | DAP Manager (iPod / Rockbox / MP3 player sync) |
+| Massive Tag Editor: easy tool to organize your library | Smart Playlists (plain-language, offline) |
 |:---:|:---:|
-| ![Smart playlist generator from a plain-language query, offline](assets/screenshot-smartplaylist.jpg) | ![DAP manager syncing FLAC albums to an iPod or MP3 player](assets/screenshot-dap.jpg) |
+| ![Mass tag editor to organize your music library](assets/screenshot-masstag.jpg) | ![Smart playlist generator from a plain-language query, offline](assets/screenshot-smartplaylist.jpg) |
 
-| FLAC Authenticity Checker | AutoEQ to Rockbox EQ Converter |
+| DAP Manager (iPod / Rockbox / MP3 player sync) | FLAC Authenticity Checker |
 |:---:|:---:|
-| ![FLAC authenticity checker with real-time spectrogram](assets/screenshot-flac.jpg) | ![AutoEQ to Rockbox parametric EQ converter with response graph](assets/screenshot-eq.jpg) |
+| ![DAP manager with the connected Rockbox player at the top and the albums on PC and player](assets/screenshot-dap.jpg) | ![FLAC authenticity checker with real-time spectrogram](assets/screenshot-flac.jpg) |
+
+| Rockbox Studio: build any theme on a canvas, for any screen |
+|:---:|
+| ![Rockbox theme editor canvas with layers and inspector, editing a vinyl record theme for a Rockbox player](assets/screenshot-rockbox-canvas.jpg) |
+
+| Rockbox Studio: every theme drawn the way the player draws it | A theme that changes with the time of day |
+|:---:|:---:|
+| ![Rockbox theme manager showing every installed theme as the player draws it](assets/screenshot-rockbox-themes.jpg) | ![Rockbox theme canvas with images that change with the hour of the day](assets/screenshot-rockbox-aurora.jpg) |
+
+| Menus: your own Database menu | Settings: snapshots of the player, compared and restored |
+|:---:|:---:|
+| ![Editor for the Rockbox Database menu with custom entries and line formats](assets/screenshot-rockbox-menus.jpg) | ![Rockbox settings backup with snapshots you can compare and restore](assets/screenshot-rockbox-settings.jpg) |
+
+| Controls: quick screen, hotkeys and shortcuts | AutoEQ to Rockbox EQ Converter |
+|:---:|:---:|
+| ![Rockbox quick screen, hotkeys and shortcuts editor around a drawing of the player screen](assets/screenshot-rockbox-controls.jpg) | ![AutoEQ to Rockbox parametric EQ converter with a response curve on every preset](assets/screenshot-eq.jpg) |
 
 </div>
 
@@ -87,7 +103,7 @@ This is the tool most people open Egle for. You build a list of operations and r
 
 ### 🔊 Bit-Perfect HiFi Player
 
-Lossless (FLAC / ALAC / WAV / AIFF) and lossy (MP3 / AAC / Vorbis) playback, powered by Symphonia and CPAL. The output stream opens at the format your DAC is set to in the Windows sound panel and stays there, so nothing is closed and reopened between tracks: files at another sample rate go through a transparent resampler instead. Gapless album playback and optional crossfade, ReplayGain (off / track / album), Windows media-key and SMTC integration, and a real Bit-Perfect badge that only lights up when there is no resampling in the chain. A full-screen Now Playing view shows the cover, controls and large lyrics that scroll line by line.
+Lossless (FLAC / ALAC / WAV / AIFF) and lossy (MP3 / AAC / Vorbis) playback, powered by Symphonia and CPAL. The output stream opens at the format your DAC is set to in the Windows sound panel and stays there, so nothing is closed and reopened between tracks: files at another sample rate go through a transparent resampler instead. Gapless album playback and optional crossfade, ReplayGain (off / track / album), Windows media-key and SMTC integration, and a real Bit-Perfect badge that only lights up when there is no resampling in the chain. Pause, seek, volume changes and the end of a track are free of clicks, and surround files fold down to stereo with the voices kept. A full-screen Now Playing view shows the cover, controls and large lyrics that scroll line by line, and for supporters it can show the album as a vinyl, a CD or a cassette, the same way the Picture Flow does.
 
 One exception worth stating plainly: `.opus` files are indexed, tagged and copied to your player like any other format, but they do not play. Symphonia has no Opus decoder, so Egle tells you that instead of failing with a codec error.
 
@@ -96,6 +112,8 @@ One exception worth stating plainly: `.opus` files are indexed, tagged and copie
 An indexed database of your whole collection: albums, artists, tracks, genres, playlists, favorites, listening history and statistics. Flexible folder-layout scanning (Auto, Artist-Album, or a custom token template), instant search (`Ctrl+K`), and the 3D Picture Flow cover view described below.
 
 Every track list lets you pick which columns to show and in what order, and the choice applies at once across the whole Library. Two of them are worth knowing about: **Plays**, how many times you played a track in Egle, and **Listens**, how many times it has been played worldwide. Both can sort the list, and columns can be resized by dragging.
+
+The **Genres** page shows each genre as a mosaic of its covers, with its albums, tracks and length and a play button, or as a compact list. One slider in Settings makes the album, artist, genre and playlist pages bigger or smaller.
 
 The **Statistics** page opens with your listening time for the period in large type, next to how it compares with the period before, your streak and your totals, a real podium for your top artists, and a card for your most played song.
 
@@ -131,7 +149,7 @@ All of it lives in **Settings, under Library**, behind a single master switch, a
 
 ### 🏷️ Universal Tag Editor
 
-Edit tags and lyrics (including synced LRC) on any supported format through one API. Vorbis Comments, ID3v2 and MP4 atoms are all handled the same way.
+Edit tags and lyrics (including synced LRC) on any supported format through one API. Vorbis Comments, ID3v2 and MP4 atoms are all handled the same way. Files that carry two sets of tags, like many WAV and AIFF files, are read and written in full, and when a format has nowhere to put a field Egle tells you instead of dropping it. What you save shows up in the library at once, with no scan.
 
 ### 📃 Playlists with custom covers
 
@@ -145,21 +163,23 @@ It also transfers playlists between your PC and your DAP. Egle matches the same 
 
 ### 🎼 Rockbox Studio: theme editor and settings for your player
 
-If your DAP runs Rockbox, Egle is the desktop companion for it, and this part is free on every tier.
+If your DAP runs Rockbox, Egle is the desktop companion for it, and this part is free on every tier. It is made for every Rockbox player, whatever the brand and whatever the screen: a small black and white display, a colour one, a tall touch screen. Egle reads the size, the colours and the Rockbox version of the player you plug in, and works with Rockbox 3.15, 4.0 and the daily builds.
 
-Install a theme from a `.zip` (drop it on the window), uninstall it, export one you already have, and **apply it from the PC**: Egle writes the settings the player picks up on its next start, and leaves a shortcut on the device so the time after that it takes one tap. It checks the contrast first and tells you if a theme would leave the screen unreadable, which on most players is a mess to get out of.
+The **Themes** tab lists every theme on the player and knows which one you are using. Install a theme from a `.zip` (drop it on the window), uninstall it, export one you already have, and **apply it from the PC**: Egle writes the settings the player picks up on its next start, and leaves a shortcut on the device so the time after that it takes one tap. It checks the contrast first and tells you if a theme would leave the screen unreadable, which on most players is a mess to get out of, and it tells you which files a theme is missing.
 
 Every theme is shown **the way the player shows it**. Egle reads the theme's screen files with the same rules as the Rockbox firmware and draws both screens, the menu and the now playing screen, with the real Rockbox fonts, the icon strips, the status images, the bars, the cover of the track playing in Egle and the player's own language. A state panel switches between playing, paused and stopped, and drags the battery, the volume or the position, so you can see a theme in every state before you put it on. What the preview cannot draw is marked with the tag name instead of being left out, and a theme missing a font or an image falls back to the built-in screen exactly as the player does, with a line naming what is missing. The previews were checked pixel by pixel against screen dumps taken on a real player.
 
 The **Studio** makes a theme for you. From an album cover it takes three clicks: pick the cover, pick the file, install. Four layouts are designed for each kind of screen (landscape, portrait, compact, black and white), each with a now playing screen and a menu, and the right one is chosen for your player. What comes out has the cover in a rounded frame, a band at the top with the clock, the volume, shuffle, repeat and the battery, a drawn progress bar, and text colors chosen against the photo so they stay readable. The icons, the bars and the frame are drawn by Egle at the exact size and depth of your screen, so a theme at the level of the hand crafted ones no longer needs an image editor. You can also start from Egle's own color palette, from a theme already on the player, or from nothing.
 
-And you can **edit a theme on a canvas**. Edit makes a copy of an installed theme with a new name, the original is never touched, and opens it with both screens drawn live. Take anything with the mouse and move it, resize it, snap it to the edges, bring it forward, delete it, undo. Add new elements from a menu: a text with any field of the track, the cover, the progress and volume bars, an image of yours, status strips, the clock, the battery, the menu box. An inspector changes fonts, colors, texts and images, and shows the contrast of what you see as you go. If you want the file itself, a Markup button opens it as text with the parser judging every keystroke. Everything the canvas writes is real Rockbox markup, checked by the same rules as the player before it is saved, and what you install is what you saw on screen.
+And you can **build any theme you like on a canvas**, at the size of your own screen. Start from a theme on the player, from one of the Studio's starting points or from an empty screen, and both screens are drawn live. Take anything with the mouse and move it, resize it, snap it to the edges, work in layers, group and align, undo and redo. Add new elements from a menu: a text with any field of the track, the cover, the progress and volume bars, VU meters, an image of yours, status strips, the clock, the battery, the menu box. An inspector changes fonts, colors, texts and images, and decides when each element shows (playing, paused, charging, low battery, the time of day), what it shows in each case and how it animates, frame by frame. A simulated state lets you try every case before anything reaches the player, and if you want the file itself, a Markup button opens it as text with the parser judging every keystroke. Everything the canvas writes is real Rockbox markup, checked by the same rules as the player before it is saved, and what you install is what you saw on screen. A theme already on the player can be edited on a copy, or in place with a way back to the original, renamed, or repaired by finding the fonts and images it is missing.
 
-The **Menus** tab reads the Database menu of your player, a file called tagnavi.config that Rockbox keeps in a small language nobody documents, and shows it in plain words: which of the three files is in charge, every entry spelled out, the limits of the firmware, and what the player would silently drop. You can add your own entries with a small editor and a preview in the frame of your player, or make the factory menu your own: Egle copies it exactly, and then you drag the entries into a new order, switch off the ones you never use (they stay in the file and come back with one click) and rename them. The row format, how the player writes each line of a list, is built from blocks like [track number][. ][title], with a sample row that changes as you build it. Seven ready menus are one click away, shaped on your own library: Years (only the decades you actually have), Never played, Latest arrivals, Most skipped, By quality, One of these genres, and Discographies year by year. A Smart Playlist search can become a menu entry too, and under every entry Egle counts how many albums and tracks it would find. Before anything is written Egle reads the file the way the firmware does and stops the mistakes that would empty a menu or freeze the player, a few of which we only found by trying them on a real player. The factory file is never touched, and one click puts the stock menu back.
+The **Menus** tab reads the Database menu of your player, a file called tagnavi.config that Rockbox keeps in a small language nobody documents, and shows it in plain words: which of the three files is in charge, every entry spelled out, the limits of the firmware, and what the player would silently drop. You can add your own entries with a small editor and a preview in the frame of your player, or make the factory menu your own: Egle copies it exactly, and then you drag the entries into a new order, switch off the ones you never use (they stay in the file and come back with one click) and rename them. The row format, how the player writes each line of a list, is built from blocks like [track number][. ][title], with a sample row that changes as you build it. Seven ready menus are one click away, shaped on your own library: Years (only the decades you actually have), Never played, Latest arrivals, Most skipped, By quality, One of these genres, and Discographies year by year. A Smart Playlist search can become a menu entry too, and under every entry Egle counts how many albums and tracks it would find. Before anything is written Egle reads the file the way the firmware does and stops the mistakes that would empty a menu or freeze the player, a few of which we only found by trying them on a real player. The factory file is never touched, and one click puts the stock menu back. The same tab arranges the player's main menu too: drag the entries into the order you want, hide the ones you never use, and pick the screen the player opens on.
 
-**Settings** takes a snapshot of your player: either just the settings file, or the whole `.rockbox` folder. You can compare a snapshot with the player as it is now, put back only the entries you pick, and **move your settings to a second player**, where Egle works out which ones exist on the other device, which files it has to bring along and which ones cannot travel, and says so (Supporter). Shortcuts, EQ presets and the quick screen are editable from the PC too, which beats doing it with the player's own buttons.
+**Settings** takes a snapshot of your player: either just the settings file, or the whole `.rockbox` folder. You can compare a snapshot with the player as it is now, put back only the entries you pick, and **move your settings to a second player**, where Egle works out which ones exist on the other device, which files it has to bring along and which ones cannot travel, and says so (Supporter).
 
-Last, a **check-up** of the device: themes missing a font or a background, backgrounds sized for another screen, leftover files no theme uses, and how much space you would get back. The details of a theme also say what a broken screen file has wrong, with the line and the column, which the player itself never tells you.
+**Controls** edits the quick screen around a drawing of your display, the hotkeys and the Shortcuts menu from the PC, which beats doing it with the player's own buttons. **EQ presets** lists the presets on the player with their curve, and opens any of them in the EQ Converter to tweak it and send it back.
+
+Last, **Diagnostics** is a check-up of the device: themes missing a font or a background, backgrounds sized for another screen, leftover files no theme uses, and how much space you would get back. It also tells you which albums PictureFlow will show as a question mark and fixes them, updates Rockbox itself from a release or daily build zip without touching the bootloader, and changes the logo the player shows while it starts. The details of a theme also say what a broken screen file has wrong, with the line and the column, which the player itself never tells you.
 
 Two tools here write to the player, and only one of them asks you to be a supporter. That is on purpose: Rockbox Studio looks after the player's own firmware, its themes and its settings, and it is free on every tier because it is the tool Egle introduces itself to the Rockbox community with. Smart Playlists copy your music onto the device, and that is the part reserved for supporters. Moving settings from one player to another is the single exception inside Rockbox Studio.
 
@@ -171,13 +191,15 @@ A real-time spectrogram (FFT) to spot fake or up-transcoded FLAC files at a glan
 
 ### 🎚️ AutoEQ to Rockbox EQ Converter
 
-Turn AutoEQ headphone profiles into native Rockbox `.cfg` parametric-EQ files, with biquad fitting (L-BFGS-B) and a live response graph. Batch import with sub-folder organization.
+Turn AutoEQ headphone profiles into native Rockbox `.cfg` parametric-EQ files, with biquad fitting (L-BFGS-B) and a live response graph. Batch import with sub-folder organization. Every preset shows its curve, and Send to player writes it straight into the player's EQ folder with a restore point; a preset already on the player opens back in the converter to tweak.
 
 ### 💿 Cover-Art / DAP Manager
 
 Scan albums and embed, resize, extract or clean cover art across FLAC, MP3, M4A, OGG, WAV and AIFF. It reads any folder layout (Auto mode finds your albums at any depth, so Artist / Album collections from MusicBee, iTunes, foobar2000 or a NAS show up without any setup) and mirrors that same structure onto your DAP when it copies.
 
 There is also an advanced scan: for the files you have on both your PC and your DAP, it compares the tags and the audio quality, shows you exactly what differs (quality, tags or just modified), and re-syncs the ones you pick in either direction, with live speed and ETA. Handy when you are getting a Rockbox DAP ready or keeping it in sync.
+
+With a Rockbox player the DAP Manager shows the player at the top, like Rockbox Studio, and can also take music off it safely: files your PC already has are simply removed, anything else first goes to a Player trash on your PC, checked byte by byte, and Put back returns it in one click. System files like Thumbs.db, desktop.ini and .DS_Store are never copied to the player.
 
 ### Plus
 
@@ -193,9 +215,9 @@ A lot of people land on Egle coming from another music app, so here is where it 
 - **From MusicBee or MediaMonkey:** Egle is far lighter (one 15 MB app, installing is optional) and nicer to look at, and it still covers the full job: library, tagging, bit-perfect playback and DAP sync, without the clutter. Artist photos, biographies and missing covers get filled in for you instead of needing a plugin.
 - **From foobar2000:** the bit-perfect playback you expect, but with a real bulk tag editor, a cover-art manager and a FLAC authenticity checker already built in, wrapped in a modern interface and with no extra components to track down.
 - **From MusicBrainz Picard:** the same fingerprint matching against AcoustID and the same official MusicBrainz data, except here it is one operation inside a wider cleanup pass, it fills only the fields you let it touch, and it shows you the result file by file before writing anything.
-- **Coming from a Rockbox or iPod setup:** Egle scans your library at any folder depth, mirrors it onto the player, syncs the cover art, builds smart playlists straight onto the device, and can compare tags and audio quality between PC and DAP to keep both sides in sync. On a Rockbox player it also manages the themes, shows them the way the player draws them, edits them on a canvas, makes new ones from an album cover in three clicks, applies them without digging through the device menus, edits the Database menu, and backs up the player settings so you can put them back or move them to another player. The AutoEQ to Rockbox EQ converter lives in the same app.
-- **From a Rockbox theme made by hand:** the theme editors people use for Rockbox are a text editor and an image editor, and the player tells you nothing when a screen file has a mistake, it just refuses it. Egle draws the screens as the firmware would, points at the error with its line and column, lets you move things with the mouse, and writes markup that passes the same checks as the player.
-- **From Rockbox Utility:** the official tool installs the firmware and downloads themes, and Egle does neither: firmware flashing is the one operation that can really break a player, so it is left to the tool that is made for it. What Egle adds is everything after that, on the PC: a theme editor that shows the screens as the player draws them, a designer that makes a theme from an album cover, one-click apply, an editor for the Database menu, settings backup and transfer between players, and a device check-up. Use both.
+- **Coming from a Rockbox or iPod setup:** Egle scans your library at any folder depth, mirrors it onto the player, syncs the cover art, builds smart playlists straight onto the device, and can compare tags and audio quality between PC and DAP to keep both sides in sync. On a Rockbox player, whatever its brand or screen, it also manages the themes, shows them the way the player draws them, lets you build any theme on a canvas, makes new ones from an album cover in three clicks, applies them without digging through the device menus, edits the Database and main menus, and backs up the player settings so you can put them back or move them to another player. The AutoEQ to Rockbox EQ converter lives in the same app.
+- **From a Rockbox theme made by hand:** the theme editors people use for Rockbox are a text editor and an image editor, and the player tells you nothing when a screen file has a mistake, it just refuses it. Egle draws the screens as the firmware would, points at the error with its line and column, lets you move things with the mouse, shows every state from charging to the time of day, and writes markup that passes the same checks as the player.
+- **From Rockbox Utility:** the official tool puts Rockbox on a player for the first time and downloads themes, and Egle does neither: that first install is the one step that can really break a player, so it is left to the tool that is made for it. Once Rockbox is there, Egle can update it from a release or daily build zip, checked against your player and without touching the bootloader. What Egle adds is everything after that, on the PC: a theme editor that shows the screens as the player draws them, a designer that makes a theme from an album cover, one-click apply, an editor for the Database and main menus, settings backup and transfer between players, and a device check-up. Use both.
 
 One app instead of five, easy on the eyes, and free to download and use. Windows only for now.
 
