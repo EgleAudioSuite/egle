@@ -1,0 +1,90 @@
+// Egle additions on top of Just the Docs, for what assets/js/egle-site.js
+// adds to the page. Plain CSS on purpose, with the colours written out:
+// the same rules are used by the local preview of the site.
+
+// The logo next to the site name.
+.site-title .egle-logo {
+  width: 28px;
+  height: 28px;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
+
+// GitHub alerts: > [!NOTE], [!TIP], [!IMPORTANT], [!WARNING], [!CAUTION].
+.main-content blockquote.egle-alert {
+  margin: 1rem 0;
+  padding: 0.6rem 1rem;
+  border-left: 4px solid #8b82f2;
+  border-radius: 0 6px 6px 0;
+  background: rgba(139, 130, 242, 0.07);
+}
+.main-content blockquote.egle-alert > :last-child { margin-bottom: 0; }
+.main-content .egle-alert-title {
+  margin: 0 0 0.25rem;
+  font-weight: 600;
+}
+.egle-alert-note      { border-left-color: #4493f8 !important; background: rgba(68, 147, 248, 0.08) !important; }
+.egle-alert-note      .egle-alert-title { color: #4493f8; }
+.egle-alert-tip       { border-left-color: #3fb950 !important; background: rgba(63, 185, 80, 0.08) !important; }
+.egle-alert-tip       .egle-alert-title { color: #3fb950; }
+.egle-alert-important { border-left-color: #ab7df8 !important; background: rgba(171, 125, 248, 0.09) !important; }
+.egle-alert-important .egle-alert-title { color: #ab7df8; }
+.egle-alert-warning   { border-left-color: #d29922 !important; background: rgba(210, 153, 34, 0.08) !important; }
+.egle-alert-warning   .egle-alert-title { color: #d29922; }
+.egle-alert-caution   { border-left-color: #f85149 !important; background: rgba(248, 81, 73, 0.08) !important; }
+.egle-alert-caution   .egle-alert-title { color: #f85149; }
+
+// The sections of the current page, in the sidebar.
+.egle-toc {
+  list-style: none;
+  margin: 0.15rem 0 0.6rem 1rem;
+  padding: 0 0 0 0.5rem;
+  border-left: 1px solid #262a37;
+}
+.egle-toc li { margin: 0; padding: 0; }
+.egle-toc li::before { content: none; }
+.egle-toc a {
+  display: block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  color: #9aa0b4;
+  font-size: 0.8125rem;
+  line-height: 1.3;
+  text-decoration: none;
+}
+.egle-toc a:hover { color: #f3f4f7; background: rgba(139, 130, 242, 0.08); }
+.egle-toc a.is-current {
+  color: #f3f4f7;
+  background: rgba(139, 130, 242, 0.16);
+  box-shadow: inset 2px 0 0 #8b82f2;
+}
+
+// Show the markup: the <details> boxes of the guide.
+.main-content details {
+  margin: 1rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #262a37;
+  border-radius: 6px;
+}
+.main-content summary { cursor: pointer; color: #8b82f2; }
+
+// Screenshots open full size.
+.main-content img.egle-zoomable { cursor: zoom-in; }
+.egle-zoom {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(6, 7, 11, 0.92);
+  cursor: zoom-out;
+}
+.egle-zoom img {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 4px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+.egle-zoom img.egle-pixels { image-rendering: pixelated; }
