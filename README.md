@@ -24,7 +24,7 @@
 - a **mass tag editor** that can auto-fix MP3 and FLAC tags, recognize a song from the audio itself and fill in the official details, remove the "explicit" tag for you, tidy up genres and artist separators, renumber tracks, calculate ReplayGain for even volume and clear junk metadata across thousands of files at once;
 - a **bit-perfect HiFi music player** with ReplayGain, gapless album playback and a transparent resampler that handles mixed sample rates without a gap between tracks;
 - a **music library manager** with albums, artists, genres, playlists, favorites, listening history, a duplicate finder, smart playlists from plain-language queries and a 3D cover-flow view where your albums can look like vinyl records, CDs or cassettes;
-- a **FLAC authenticity checker** (real-time spectrogram) to spot fake or transcoded FLACs;
+- a **FLAC authenticity checker** that reads the whole track and tells you if a FLAC is really lossless, came from an MP3 or is hi-res upsampled from CD quality;
 - a **cover-art / DAP manager** to embed, resize and clean artwork across formats, sync albums to a Rockbox player at any folder depth, and compare tags and quality between PC and device;
 - a **Rockbox theme designer and settings manager** for any DAP running Rockbox, whatever its brand and screen: see every theme the way the player draws it, build any theme you like on a canvas, make one from an album cover in three clicks, apply it from the PC, rebuild the Database and main menus the way you browse, back up and restore the player settings, move them to a second player, and check the device for missing files;
 - an **AutoEQ to Rockbox EQ converter** for your DAP.
@@ -63,7 +63,7 @@ It is built with Rust and Tauri, so it is a single light `.exe` (around 15 MB). 
 
 | DAP Manager (iPod / Rockbox / MP3 player sync) | FLAC Authenticity Checker |
 |:---:|:---:|
-| ![DAP manager with the connected Rockbox player at the top and the albums on PC and player](assets/screenshot-dap.jpg) | ![FLAC authenticity checker with real-time spectrogram](assets/screenshot-flac.jpg) |
+| ![DAP manager with the connected Rockbox player at the top and the albums on PC and player](assets/screenshot-dap.jpg) | ![FLAC authenticity checker with verdict, spectrogram and whole track spectrum](assets/screenshot-flac.jpg) |
 
 | Rockbox Studio: build any theme on a canvas, for any screen |
 |:---:|
@@ -189,7 +189,7 @@ Every write to the player makes a restore point on your PC first, and nothing is
 
 ### 📈 FLAC Authenticity Checker
 
-A real-time spectrogram (FFT) to spot fake or up-transcoded FLAC files at a glance.
+Tells you if a FLAC is the real thing. Egle reads the whole track, four files at a time, and gives a verdict plus five checks: lossy origin (the cutoff an MP3 or AAC leaves behind), real bit depth (a 24 bit file that is really 16 bit), true hi-res (a 96 or 192 kHz file upsampled from CD quality), clipping and dynamics, with DR, loudness (LUFS) and loudness range next to them. The spectrogram works the way you know from Spek: colour schemes, dynamic range, linear or log scale, FFT size and window, drag to zoom, click to listen from that point. Under it, the spectrum of the whole track draws the loud passages as a second curve, which is where an upsampled file gives itself away. Save the picture as PNG and the results of a whole album as CSV.
 
 ### 🎚️ AutoEQ to Rockbox EQ Converter
 
@@ -216,6 +216,7 @@ A lot of people land on Egle coming from another music app, so here is where it 
 - **From Mp3tag or TagScanner:** the same batch tag editing you already know, plus a live preview of every change, an undo history and ready-made cleanup recipes. Egle also recognizes a song from the audio itself and writes the official details, which is the case those tools leave you to solve by hand. And it does not stop at tags: it plays your music, manages your cover art and syncs your library to a DAP, all in the same window.
 - **From MusicBee or MediaMonkey:** Egle is far lighter (one 15 MB app, installing is optional) and nicer to look at, and it still covers the full job: library, tagging, bit-perfect playback and DAP sync, without the clutter. Artist photos, biographies and missing covers get filled in for you instead of needing a plugin.
 - **From foobar2000:** the bit-perfect playback you expect, but with a real bulk tag editor, a cover-art manager and a FLAC authenticity checker already built in, wrapped in a modern interface and with no extra components to track down.
+- **From Spek or a lossless checker:** the same spectrogram you read by eye, plus a verdict that does the reading for you, the checks those tools leave out (fake 24 bit, hi-res upsampled from CD quality, clipping, DR and loudness) and a queue that takes a whole album. Click the spectrogram to hear the passage you are looking at.
 - **From MusicBrainz Picard:** the same fingerprint matching against AcoustID and the same official MusicBrainz data, except here it is one operation inside a wider cleanup pass, it fills only the fields you let it touch, and it shows you the result file by file before writing anything.
 - **Coming from a Rockbox or iPod setup:** Egle scans your library at any folder depth, mirrors it onto the player, syncs the cover art, builds smart playlists straight onto the device, and can compare tags and audio quality between PC and DAP to keep both sides in sync. On a Rockbox player, whatever its brand or screen, it also manages the themes, shows them the way the player draws them, lets you build any theme on a canvas, makes new ones from an album cover in three clicks, applies them without digging through the device menus, edits the Database and main menus, and backs up the player settings so you can put them back or move them to another player. The AutoEQ to Rockbox EQ converter lives in the same app.
 - **From a Rockbox theme made by hand:** the theme editors people use for Rockbox are a text editor and an image editor, and the player tells you nothing when a screen file has a mistake, it just refuses it. Egle draws the screens as the firmware would, points at the error with its line and column, lets you move things with the mouse, shows every state from charging to the time of day, and writes markup that passes the same checks as the player.
