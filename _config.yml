@@ -12,7 +12,7 @@
 title: Egle
 tagline: Music library manager, HiFi player and mass tag editor for Windows
 description: >-
-  Free music suite for Windows: mass tag editor, bit-perfect HiFi player,
+  Free music suite for Windows: mass tag editor, bit perfect HiFi player,
   3D album shelf, FLAC checker, Rockbox theme designer and player settings.
 url: https://egleaudiosuite.github.io
 baseurl: /egle
@@ -71,12 +71,112 @@ defaults:
       title: Egle
       nav_order: 1
       permalink: /
-      image: /assets/screenshot-library.jpg
+      image: /assets/hero-v4.jpg
+  - scope:
+      path: docs/features.md
+    values:
+      title: All the features
+      nav_order: 2
+      description: >-
+        Everything Egle does, tool by tool: tag editor, player, library, Picture Flow,
+        online lookups, Rockbox Studio, FLAC checker, DAP manager and EQ converter.
+      image: /assets/hero-v4.jpg
+  # One page per tool, under "All the features" in the sidebar, in the same
+  # order as the home page.
+  - scope:
+      path: docs/rockbox-studio.md
+    values:
+      title: Rockbox Studio
+      parent: All the features
+      nav_order: 1
+      description: >-
+        Rockbox themes shown the way your player draws them, a canvas to build your own,
+        the Database and main menus, settings backup and a checkup of the device.
+      image: /assets/screenshot-rockbox-four-views.jpg
+  - scope:
+      path: docs/picture-flow.md
+    values:
+      title: Picture Flow
+      parent: All the features
+      nav_order: 2
+      description: >-
+        Your albums on a 3D shelf as vinyl records, CDs and cassettes,
+        with a look for each artist, genre or era and graphic mods you draw yourself.
+      image: /assets/screenshot-pictureflow-full.jpg
+  - scope:
+      path: docs/player-and-library.md
+    values:
+      title: Player and library
+      parent: All the features
+      nav_order: 3
+      description: >-
+        A bit perfect player with gapless playback and ReplayGain, and a library with genres,
+        statistics, a duplicate finder, playlists and smart playlists.
+      image: /assets/screenshot-album-popularity.jpg
+  - scope:
+      path: docs/dap-manager.md
+    values:
+      title: DAP Manager
+      parent: All the features
+      nav_order: 4
+      description: >-
+        Cover art across formats, your library copied to a Rockbox player with the same folders,
+        PC and player compared, and music taken off it safely.
+      image: /assets/screenshot-dap.jpg
+  - scope:
+      path: docs/eq-converter.md
+    values:
+      title: EQ Converter
+      parent: All the features
+      nav_order: 5
+      description: >-
+        AutoEQ headphone profiles turned into Rockbox parametric EQ presets
+        and sent straight to the player.
+      image: /assets/screenshot-eq.jpg
+  - scope:
+      path: docs/flac-checker.md
+    values:
+      title: FLAC checker
+      parent: All the features
+      nav_order: 6
+      description: >-
+        Is that FLAC really lossless? A verdict, five checks and a spectrogram
+        you can click to listen from.
+      image: /assets/screenshot-flac.jpg
+  - scope:
+      path: docs/online-lookups.md
+    values:
+      title: Online lookups
+      parent: All the features
+      nav_order: 7
+      description: >-
+        Artist photos, biographies, missing covers, lyrics and popularity,
+        all behind one switch you can turn off.
+      image: /assets/screenshot-artists.jpg
+  - scope:
+      path: docs/tag-editors.md
+    values:
+      title: Tag editors
+      parent: All the features
+      nav_order: 8
+      description: >-
+        The Massive Tag Editor cleans up thousands of files at once, with a live preview and undo,
+        and the Tag Editor fixes a few tracks by hand, lyrics included.
+      image: /assets/screenshot-masstag.jpg
+  - scope:
+      path: docs/compare.md
+    values:
+      title: How Egle compares
+      nav_order: 3
+      description: >-
+        Coming from Mp3tag, MusicBee, foobar2000, Spek, Picard or a Rockbox tool?
+        Here is where Egle fits, one app at a time.
+      image: /assets/hero-v4.jpg
   - scope:
       path: docs/rockbox-theme-guide.md
     values:
       title: How to make a Rockbox theme
-      nav_order: 2
+      nav_order: 4
       description: >-
         A step by step guide to designing your own Rockbox theme on a canvas,
         without writing code, with two free themes to install and open.
@@ -85,7 +185,7 @@ defaults:
       path: docs/picture-flow-mods.md
     values:
       title: Picture Flow mods
-      nav_order: 3
+      nav_order: 5
       description: >-
         Draw your own records, CDs and tapes for the Egle 3D album shelf:
         the seventeen layers, the files and the rules.
