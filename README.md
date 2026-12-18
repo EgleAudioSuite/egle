@@ -7,7 +7,7 @@
 **All-in-one music suite for Windows: batch tag editor with audio fingerprint recognition, bit-perfect HiFi player, a 3D shelf with vinyl records, CDs and cassettes, FLAC authenticity checker, cover-art manager, a Rockbox theme designer and settings manager and an AutoEQ to Rockbox converter, all in a single 15 MB native app.**
 
 [![Download](https://img.shields.io/badge/⬇%20Download-Get%20the%20app-7C3AED?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/EgleAudioSuite/egle/releases/latest)
-[![Latest Release](https://img.shields.io/badge/Latest-v3.0.0-0EA5E9?style=for-the-badge)](https://github.com/EgleAudioSuite/egle/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Latest-v4.0.0-0EA5E9?style=for-the-badge)](https://github.com/EgleAudioSuite/egle/releases/latest)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#%EF%B8%8F-system-requirements)
 [![Support on Patreon](https://img.shields.io/badge/Support-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/egleMusic)
 
